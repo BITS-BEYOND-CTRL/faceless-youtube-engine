@@ -1,4 +1,6 @@
 # Faceless YouTube Engine — APEX
+
+> 🌐 **Live website:** not deployed — run locally (see instructions below). Portfolio: [https://bits-beyond-ctrl.github.io/](https://bits-beyond-ctrl.github.io/)
 7 modules: Trend Radar (outlier score), Transformative Recreation, Video/Thumbnail Factory, QA Gate, Publisher, Analytics Watchdog (6h/24h/72h/7d, title rescue), Comment Intelligence.
 Default config: Build-in-public Shorts, 1/day, sharp honest persona. Forbidden: medical/financial/legal advice personas, staged distress, shock-bait, copied/reuploaded content.
 ## BYOK
